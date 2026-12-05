@@ -10,7 +10,7 @@ targets:
     type: application
     platform: iOS
     sources:
-      - path: PadBridge
+          path: PadBridge
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: pl.padbridge.ios
