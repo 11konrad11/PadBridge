@@ -1,26 +1,25 @@
 name: PadBridge
 
 options:
-bundleIdPrefix: pl.padbridge
-deploymentTarget:
-iOS: "17.0"
+  bundleIdPrefix: pl.padbridge
+  deploymentTarget:
+    iOS: "17.0"
 
 targets:
-PadBridge:
-type: application
-platform: iOS
-sources:
-- path: PadBridge
-
-settings:
-base:
-PRODUCT_BUNDLE_IDENTIFIER: pl.padbridge.ios
-PRODUCT_NAME: PadBridge
-SWIFT_VERSION: "5.0"
-IPHONEOS_DEPLOYMENT_TARGET: "17.0"
-TARGETED_DEVICE_FAMILY: "1,2"
-GENERATE_INFOPLIST_FILE: YES
-INFOPLIST_KEY_GCSupportsControllerUserInteraction: YES
-INFOPLIST_KEY_GCSupportedGameControllers: "[ExtendedGamepad]"
-INFOPLIST_KEY_NSLocalNetworkUsageDescription: "PadBridge wysyła dane kontrolera do komputera w sieci lokalnej."
-INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "PadBridge obsługuje kontroler DualShock 4."
+  PadBridge:
+    type: application
+    platform: iOS
+    sources:
+      - path: PadBridge
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: pl.padbridge.ios
+        PRODUCT_NAME: PadBridge
+        SWIFT_VERSION: "5.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_GCSupportsControllerUserInteraction: YES
+        INFOPLIST_KEY_GCSupportedGameControllers: "[ExtendedGamepad]"
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: "PadBridge wysyła dane kontrolera do komputera w sieci lokalnej."
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "PadBridge obsługuje kontroler DualShock 4."
